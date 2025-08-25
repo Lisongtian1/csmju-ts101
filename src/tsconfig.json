@@ -1,0 +1,14 @@
+{
+    //visit https://www.typescriptlang.org/tsconfig for more information about this file
+    "compilerOptions": {
+        //File to be compiled
+        "rootDir": "./src",
+        "outDir": "./dist",
+
+        //Target JavaScript version
+        "target": "ES5",
+        "module": "commonjs",
+        "strict": true,
+        "esModuleInterop": true
+    }
+}
